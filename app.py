@@ -71,6 +71,6 @@ ax.set_ylim(0, 10)
 st.pyplot(fig)
 
 st.markdown(
-    "<small>Người tạo: Võ Hoàng Gia Hân - MSSV: [Điền MSSV của bạn]</small>",
+    "<small>Người tạo: Võ Hoàng Gia Hân - 082308003662: </small>",
     unsafe_allow_html=True,
-)[cite: 1, 2, 4, 5, 6, 7, 8]
+)
